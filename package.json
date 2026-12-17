@@ -1,0 +1,14 @@
+{
+  "name": "pillow-midnight-text",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "One short line \u2014 the 12 a.m.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
